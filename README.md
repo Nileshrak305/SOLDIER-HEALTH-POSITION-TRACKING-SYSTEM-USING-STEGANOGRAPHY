@@ -1,0 +1,2 @@
+# SOLDIER-HEALTH-POSITION-TRACKING-SYSTEM-USING-STEGANOGRAPHY
+The Soldier Health &amp; Position Tracking System enables the military to monitor a soldier’s real-time GPS location and vital health data such as body temperature and heart rate. It also allows soldiers to send manual help requests or automatic distress alerts, helping command units provide quick medical support and rescue when needed.
